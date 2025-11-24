@@ -1,0 +1,24 @@
+model:
+  family: llama
+  size: 1B
+  checkpoint_dir: null
+
+data:
+  dataset: sum
+  split: train
+  max_examples: 32
+  shuffle_seed: 42
+  system_prompt: null
+
+adaptation:
+  target_layers: null
+  batch_size: 1
+  num_examples: null
+  device: auto
+  c1: 0.1
+  c2: 0.1
+
+output:
+  cache_root: cache
+  run_tag: compute-update-online
+  save_fp16: false

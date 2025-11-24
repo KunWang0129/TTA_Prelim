@@ -1,0 +1,28 @@
+# Outputs
+outputs/
+output/
+results/
+logs/
+*.log
+
+# Cached models and checkpoints
+*.pth
+*.pt
+*.ckpt
+*.pb
+*.h5
+*.pkl
+*.pickle
+checkpoints/
+models/
+saved_models/
+__pycache__/
+*.pyc
+*.pyo
+cache/
+
+# Slurm scripts and logs
+*.slurm
+slurm-*.out
+slurm-*.err
+*.sbatch

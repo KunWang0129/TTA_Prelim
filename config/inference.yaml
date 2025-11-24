@@ -1,0 +1,32 @@
+model:
+  family: llama
+  size: 1B
+  checkpoint_dir: null
+
+adapted:
+  name: google_baseline
+  run_tag: baseline
+  checkpoint_dir: null
+  cache_root: cache
+
+data:
+  dataset: sum
+  split: validation
+  max_examples: 16
+  shuffle_seed: null
+  system_prompt: null
+
+generation:
+  max_new_tokens: 128
+  temperature: 0.0
+  top_p: 1.0
+  top_k: null
+  do_sample: false
+
+runtime:
+  device: auto
+
+output:
+  root: output
+  filename_suffix: predictions
+  save_config: true
